@@ -106,7 +106,7 @@ export default function Page() {
                   <div>
                     <div className="text-3xl font-bold text-blue-600 mb-2">
 
-                      9th December 2026
+                      23rd December 2026
 
 
 
